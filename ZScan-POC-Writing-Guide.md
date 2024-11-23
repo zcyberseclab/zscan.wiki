@@ -8,7 +8,7 @@ rules:
 - method: GET
   path: /api/setup-complete
   expression: 'response.body.bcontains(b"AuthToken\":true") && response.body.bcontains(b"ApiKey\":true")
-    && response.status ==  200 '
+    && response.status ==  200'
 severity: high
 type: sensitiveinfoleak
 ```
