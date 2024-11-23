@@ -1,4 +1,4 @@
-# ZScan POC Writing Guide
+# POC Writing Guide
 
 ## Basic POC Structure
 POCs are written in YAML format with the following basic structure:
