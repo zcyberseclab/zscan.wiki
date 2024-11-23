@@ -19,7 +19,7 @@ rules:
 severity:
   medium
 type: 
-  sqlinjection
+  sqli
 ```
 
 ## Core Fields
