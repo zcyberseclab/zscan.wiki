@@ -2,7 +2,17 @@
 
 ## Basic POC Structure
 POCs are written in YAML format with the following basic structure:
-
+```yaml
+cve-id: CVE-2024-6842
+rules:
+- method: GET
+  path: /api/setup-complete
+  expression: 'response.body.bcontains(b"AuthToken\":true") && response.body.bcontains(b"ApiKey\":true")
+    && response.status ==  200 '
+severity: high
+type: sensitiveinfoleak
+```
+if there is no cve id, use component-type as cve-id
 ```yaml
 cve-id: 74cms-sqli-1
 set:  
